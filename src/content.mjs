@@ -779,7 +779,7 @@ export const site = {
           "The idea grew out of a conversation at an indie game meetup in China. I wanted someone with a story in mind to be able to build the first playable scene in their own language, even if they had never written code.",
         highlights: [
           "The beginner workspace guides you through writing a decision and two endings. Test both paths before you share.",
-          "Invite a friend to play, comment or co-edit. Save multiple AI provider profiles and choose which collaborators may use a shared key.",
+          "Invite a friend to play, comment or co-edit. Connect Copilot to 14 AI providers or OpenRouter, and choose which collaborators may use each shared key.",
           "Create a stage drama with illustrated witness cards, recorded dialogue and endings that remember a choice from the opening scene. Write one scene at a time or bring a longer script in from a spreadsheet.",
           "Switch to the professional workspace to edit source data, inspect build checks and export a standalone HTML game that plays offline.",
         ],
@@ -796,7 +796,7 @@ export const site = {
           "这个想法来自一次国内独立游戏聚会。我希望有故事想讲的人，即使从没写过代码，也能用自己熟悉的语言，亲手做出第一个能玩的场景。",
         highlights: [
           "新手模式会引导你写下一个决定和两个不同的结局。分享前，可以亲自走一遍每条路线。",
-          "邀请伙伴试玩、评论或共同编辑。可以保存多组 AI 服务配置，并选择哪些成员可以使用共享密钥。",
+          "邀请伙伴试玩、评论或共同编辑。AI 助手可连接 14 家模型服务商及 OpenRouter，也可以按密钥授权指定成员使用。",
           "用互动短剧编写分幕故事，给证词卡片配上肖像和录音，让开场的选择在谢幕时得到回应。可以逐场写，也可以从电子表格分批导入长剧本。",
           "切换到专业模式，可直接修改工程源码、查看构建检查，并导出能离线运行的独立 HTML 游戏。",
         ],
