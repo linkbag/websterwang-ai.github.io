@@ -774,11 +774,12 @@ export const site = {
         title: "Lantern Studio",
         line: "A browser-based game editor for creating visual novels, puzzles and small RPGs.",
         summary:
-          "Choose from nine game formats and build your first scene in English or Chinese. Write dialogue, design choices and playtest as you work. The editor saves your project in this browser. Download an editable backup to continue on another computer, or export a game to share.",
+          "Choose from nine game formats and build your first scene in English or Chinese. Write dialogue and playtest locally, or invite co-authors and reviewers to a shared workspace by link or QR code. Export an editable backup or a game that plays offline.",
         purpose:
           "The idea grew out of a conversation at an indie game meetup in China. I wanted someone with a story in mind to be able to build the first playable scene in their own language, even if they had never written code.",
         highlights: [
           "The beginner workspace guides you through writing a decision and two endings. Test both paths before you share.",
+          "Invite a friend to play, comment or co-edit. Save multiple AI provider profiles and choose which collaborators may use a shared key.",
           "Create a stage drama with illustrated witness cards, recorded dialogue and endings that remember a choice from the opening scene. Write one scene at a time or bring a longer script in from a spreadsheet.",
           "Switch to the professional workspace to edit source data, inspect build checks and export a standalone HTML game that plays offline.",
         ],
@@ -790,11 +791,12 @@ export const site = {
         title: "灯笼工作室 · Lantern Studio",
         line: "一款在浏览器里创作视觉小说、解谜游戏和小型角色扮演游戏的编辑器。",
         summary:
-          "从九种游戏类型中选择一种，用中文或英文搭建第一个场景。你可以写对白、设计选项，随时试玩刚改好的内容。工程会保存在当前浏览器里，也可以下载备份，换台电脑接着做，或把做好的游戏导出分享。",
+          "从九种游戏类型中选择一种，用中文或英文搭建第一个场景。可以在本机写对白、随时试玩，也可以用邀请链接或二维码，请伙伴加入共享工作区一起创作、审阅。完成后可导出可编辑的备份或离线游戏。",
         purpose:
           "这个想法来自一次国内独立游戏聚会。我希望有故事想讲的人，即使从没写过代码，也能用自己熟悉的语言，亲手做出第一个能玩的场景。",
         highlights: [
           "新手模式会引导你写下一个决定和两个不同的结局。分享前，可以亲自走一遍每条路线。",
+          "邀请伙伴试玩、评论或共同编辑。可以保存多组 AI 服务配置，并选择哪些成员可以使用共享密钥。",
           "用互动短剧编写分幕故事，给证词卡片配上肖像和录音，让开场的选择在谢幕时得到回应。可以逐场写，也可以从电子表格分批导入长剧本。",
           "切换到专业模式，可直接修改工程源码、查看构建检查，并导出能离线运行的独立 HTML 游戏。",
         ],
