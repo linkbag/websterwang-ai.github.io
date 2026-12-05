@@ -778,10 +778,10 @@ export const site = {
         purpose:
           "The idea grew out of a conversation at an indie game meetup in China. I wanted someone with a story in mind to be able to build the first playable scene in their own language, even if they had never written code.",
         highlights: [
-          "Write your first decision and two endings in the beginner workspace, or describe a game to Copilot. Play the proposed game, then apply it or ask for a change to one scene.",
-          "Invite a friend to play, comment or co-edit. Connect Copilot to 14 AI providers or OpenRouter, and choose which collaborators may use each shared key.",
+          "Build two endings, open the Materials library to add your own artwork, audio or video, and test what the player sees. The beginner guide takes you through exporting a playable game and an editable backup.",
+          "Describe a game or a scene change to Copilot and play its proposal before applying it. Choose a provider and reasoning effort on supported models. Invite friends to review or edit, and decide who may use each shared key.",
           "Create a stage drama with illustrated witness cards, recorded dialogue and endings that remember a choice from the opening scene. Write one scene at a time or bring a longer script in from a spreadsheet.",
-          "Switch to the professional workspace to edit source data, inspect build checks and export a standalone HTML game that plays offline.",
+          "Use the professional workspace to edit project source data and inspect detailed build diagnostics.",
         ],
         involvement:
           "Open Lantern Studio and choose “Create a two-ending game” to write your first decision. If you have a different idea in mind, choose “Explore game formats” and start a blank project. You can create, test and export without an account.",
@@ -795,10 +795,10 @@ export const site = {
         purpose:
           "这个想法来自一次国内独立游戏聚会。我希望有故事想讲的人，即使从没写过代码，也能用自己熟悉的语言，亲手做出第一个能玩的场景。",
         highlights: [
-          "新手模式引导你亲手写下一个决定和两个结局。也可以把创意告诉 AI 助手，先试玩它生成的游戏，再决定是否应用，还能选中某个场景继续修改。",
-          "邀请伙伴试玩、评论或共同编辑。AI 助手可连接 14 家模型服务商及 OpenRouter，也可以按密钥授权指定成员使用。",
+          "从一个选择和两个结局起步，到素材库加入自己的图片、声音或视频，在试玩中查看效果。新手指引会带你导出可玩的游戏和可继续修改的工程备份。",
+          "把游戏创意或场景修改告诉 AI 助手，先试玩再应用。可以选择服务商，为支持的模型调节推理强度，也可以邀请伙伴审阅或共同编辑，并指定谁能使用共享密钥。",
           "用互动短剧编写分幕故事，给证词卡片配上肖像和录音，让开场的选择在谢幕时得到回应。可以逐场写，也可以从电子表格分批导入长剧本。",
-          "切换到专业模式，可直接修改工程源码、查看构建检查，并导出能离线运行的独立 HTML 游戏。",
+          "切换到专业模式，可以直接修改工程源码、查看详细构建诊断。",
         ],
         involvement: "打开灯笼工作室，点击「制作双结局游戏」，写下玩家面临的第一个决定。想做别的类型，可以点击「探索游戏类型」，从空白工程开始。制作、试玩和导出都无需注册。",
         alt: "灯笼工作室中文版分镜编辑器，显示未命名工程的场景列表、对白和编辑工具",
