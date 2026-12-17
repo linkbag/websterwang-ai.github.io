@@ -477,11 +477,17 @@ export const site = {
       },
       actions: [
         {
-          en: "Request a demo",
-          zh: "预约产品演示",
-          url: "mailto:websterwangai@gmail.com?subject=Aperture%20demo",
+            en: "Open Aperture",
+            zh: "打开 Aperture",
+            url: "/aperture/",
+            showOnCard: true,
           primary: true,
         },
+          {
+            en: "Request a demo",
+            zh: "预约产品演示",
+            url: "mailto:websterwangai@gmail.com?subject=Aperture%20demo",
+          },
       ],
       en: {
         title: "Aperture",
