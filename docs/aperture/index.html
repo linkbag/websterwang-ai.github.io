@@ -4,12 +4,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; style-src 'unsafe-inline'; form-action 'none'">
-<meta http-equiv="refresh" content="0;url=https://aperture-ci.capybarawong.chatgpt.site/">
-<title>Open Aperture · Biopharma CI</title>
-<style>body{background:#0c2545;color:white;font:17px/1.6 system-ui;margin:12vh 9vw}h1{margin:0}p{color:#c1d4ed}a{color:white}</style>
-</head><body><main><h1>Aperture</h1>
-<p>Opening your private workspace…</p>
-<p lang="zh-Hans">正在打开你的私密工作区…</p>
-<a href="https://aperture-ci.capybarawong.chatgpt.site/">Continue to Aperture · <span lang="zh-Hans">继续前往 Aperture</span></a>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; form-action 'none'">
+<title>Aperture · Biopharma CI</title>
+<link rel="stylesheet" href="./launch.css">
+<script defer src="./launch.js"></script>
+</head><body>
+<header><div class="brand"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="16" cy="16" r="14"/><path d="M9 4l14 24M3 16h27M9 28L23 4"/></svg>Aperture <small>Biopharma CI</small></div><button id="lang" type="button" lang="zh-Hans">中文</button></header>
+<main>
+<div class="intro"><small data-zh="仅限受邀成员">Invite only</small>
+<h1 data-zh="打开个人工作台">Open your workbench</h1>
+<p data-zh="先连接 Tailscale，然后输入管理员提供的专用地址，即可访问 AI 顾问、研究流程和共享项目。">Connect to Tailscale and enter the private address from your administrator to access the consultant, routines and shared projects.</p></div>
+<form id="open">
+<label for="address" data-zh="工作台专用地址">Private workbench address</label>
+<input id="address" type="url" placeholder="https://… .ts.net" autocomplete="off" spellcheck="false" required aria-describedby="note error">
+<p id="note" data-zh="地址只在当前浏览器中处理。请勿输入密码、密钥或邀请链接。">The address stays in this browser. Leave out passwords, keys and invitation links.</p>
+<p id="error" role="alert" hidden data-zh="请输入以 https:// 开头、以 .ts.net 结尾的根地址。">Enter the base HTTPS address ending in .ts.net.</p>
+<label class="save"><input id="remember" type="checkbox"><span data-zh="在此浏览器中记住地址">Remember the address in this browser</span></label>
+<button type="submit"><span data-zh="打开 Aperture">Open Aperture</span> <span aria-hidden="true">→</span></button>
+</form>
+<footer><a href="https://aperture-ci.capybarawong.chatgpt.site/" data-zh="打开原共享网站">Previous shared site</a><a id="back" href="/projects/aperture/" data-zh="关于 Aperture">About Aperture</a></footer>
 </main></body></html>

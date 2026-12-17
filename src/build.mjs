@@ -119,25 +119,8 @@ function detail(project, lang) {
 
 await fs.rm(outputRoot, { recursive: true, force: true });
 await fs.mkdir(outputRoot, { recursive: true });
-// This fixed destination handles sign-in on Aperture's own private origin.
-// No project state, credentials, URL parameters or fragments are forwarded.
-const apertureOrigin = "https://aperture-ci.capybarawong.chatgpt.site/";
-await fs.mkdir(path.join(outputRoot, "aperture"), { recursive: true });
-await fs.writeFile(path.join(outputRoot, "aperture/index.html"), `<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; style-src 'unsafe-inline'; form-action 'none'">
-<meta http-equiv="refresh" content="0;url=${apertureOrigin}">
-<title>Open Aperture · Biopharma CI</title>
-<style>body{background:#0c2545;color:white;font:17px/1.6 system-ui;margin:12vh 9vw}h1{margin:0}p{color:#c1d4ed}a{color:white}</style>
-</head><body><main><h1>Aperture</h1>
-<p>Opening your private workspace…</p>
-<p lang="zh-Hans">正在打开你的私密工作区…</p>
-<a href="${apertureOrigin}">Continue to Aperture · <span lang="zh-Hans">继续前往 Aperture</span></a>
-</main></body></html>`, "utf8");
+// Build a standalone launcher without embedding the private computer name or workspace data.
+await fs.cp(path.join(sourceRoot, "src/aperture"), path.join(outputRoot, "aperture"), { recursive: true });
 await fs.cp(path.join(sourceRoot, "assets"), path.join(outputRoot, "assets"), { recursive: true });
 const studioRoot = path.join(sourceRoot, "lantern-studio");
 const editorHtml = new Set(["index.html", "lantern-connect.html"]);
